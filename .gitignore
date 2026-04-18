@@ -1,0 +1,26 @@
+# Next.js
+frontend/.next/
+frontend/node_modules/
+frontend/out/
+frontend/build
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# FastAPI / Python
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+backend/.env
+backend/.venv
+backend/venv/
+backend/env/
+backend/sql_app.db
+
+# OS / Misc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
