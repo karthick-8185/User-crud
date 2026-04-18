@@ -1,0 +1,26 @@
+export interface User {
+  id: number;
+  name: string;
+  email: string;
+  created_at: string;
+  updated_at: string;
+}
+
+export interface UserCreate {
+  name: string;
+  email: string;
+  password?: string;
+}
+
+export interface UserUpdate {
+  name?: string;
+  email?: string;
+  password?: string;
+}
+
+export interface UserListResponse {
+  items: User[];
+  total: number;
+  page: number;
+  size: number;
+}
